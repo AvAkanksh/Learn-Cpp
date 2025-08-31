@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/HelloWorld.dir/src/Main.cpp.o -c /home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/src/Main.cpp",
+  "file": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/src/Main.cpp",
+  "output": "CMakeFiles/HelloWorld.dir/src/Main.cpp.o"
+},
+{
+  "directory": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/HelloWorld.dir/src/temp.cpp.o -c /home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/src/temp.cpp",
+  "file": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/TheChernoCppPlaylist/src/temp.cpp",
+  "output": "CMakeFiles/HelloWorld.dir/src/temp.cpp.o"
+}
+]

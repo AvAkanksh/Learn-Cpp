@@ -1,0 +1,4 @@
+# ninja log v6
+1	24	1752586080008231746	CMakeFiles/hello_world.dir/src/Main.cpp.o	70a06186dab95716
+1	297	1752586080007203054	CMakeFiles/hello_world.dir/src/Logger.cpp.o	bace6772db16cb0a
+297	407	1752586080304389041	hello_world	dc43e948f2ee858c

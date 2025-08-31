@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/hello_world.dir/src/Logger.cpp.o -c /home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/src/Logger.cpp",
+  "file": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/src/Logger.cpp",
+  "output": "CMakeFiles/hello_world.dir/src/Logger.cpp.o"
+},
+{
+  "directory": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/build",
+  "command": "/usr/bin/g++ -g -std=gnu++17 -o CMakeFiles/hello_world.dir/src/Main.cpp.o -c /home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/src/Main.cpp",
+  "file": "/home/akanksh/Documents/Gitrepos/Learn-Cpp/hello_world/src/Main.cpp",
+  "output": "CMakeFiles/hello_world.dir/src/Main.cpp.o"
+}
+]
